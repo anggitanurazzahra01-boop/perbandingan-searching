@@ -1,3 +1,3 @@
-| Algoritma | Langkah (10 Data) Langkah (20 Data) | Cara Kerjanya Singkat | Waktu (ms) |
+| Algoritma | Langkah (10 Data) | Langkah (20 Data) | Cara Kerjanya Singkat | Waktu (ms) |
 | --- | --- | --- | --- | --- |
-| Linear Search
+| Linear Search | 5 Langkah | 5 Langkah | Cek satu persatu dari depan sampai ketemu 10 | Tergantung PC |
