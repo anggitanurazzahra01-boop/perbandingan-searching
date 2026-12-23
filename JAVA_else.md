@@ -53,6 +53,7 @@ public class CekKelulusan {
   }
 }
 ```
+Contoh ini source code Java buat ngecek apakah nilai minimal 75, dan karena 68 kurang dari batas itu, cabang else yang jalan buat mencetak "Remedial.".
 
 ### CONTOH 2 (CEK GENAP ATAU GANJIL)
 ```
@@ -68,6 +69,7 @@ public class CekGenapGanjil {
   }
 }
 ```
+Contoh ini source code Java buat nentuin paritas angka pakai sisa bagi % 2; karena 7 tidak habis dibagi dua, blok else mencetak "Ganjil.".
 
 ### CONTOH 3 (CEK KECUKUPAN SALDO)
 ```
@@ -84,6 +86,7 @@ public class CekSaldoDompet {
   }
 }
 ```
+Contoh ini source code Java buat ngebandingin saldo sama harga, dan karena saldonya belum cukup, bagian else mencetak "Saldo kurang.".
 
 ### CONTOH 4 (CEK STATUS LOGIN)
 ```
@@ -99,6 +102,7 @@ public class CekStatusLogin {
   }
 }
 ```
+Contoh ini source code Java buat ngecek variabel boolean login; karena nilainya false, blok else yang jalan buat minta login dulu.
 
 ### CEK CONTOH 5 (CEK STOK BARANG)
 ```
@@ -114,3 +118,4 @@ public class CekStokBarang {
   }
 }
 ```
+Contoh ini source code Java buat mastiin stok lebih dari 0, dan karena masih 0, cabang else yang mencetak "Habis.".
