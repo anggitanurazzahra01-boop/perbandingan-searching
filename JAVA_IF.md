@@ -28,7 +28,21 @@ Di halaman W3Schools juga dijelasin lewat aturan penulisan dan jebakan kecil yan
 - Boolean langsung: variabel bertipe boolean bisa langsung masuk ke if (aktif) tanpa perlu ditulis == true, dan kalau nilainya false blok di dalamnya dilewati.
 - Risiko tanpa { }: kalau kurung kurawal dihilangkan, cuma baris pertama tepat setelah if yang terikat kondisi, sedangkan baris kedua dan seterusnya tetap jalan terus.
 
-## 5 CONTOH KODE
+### Example JAVA if
+```
+public class JavaIfExample {
+  public static void main(String[] args) {
+    boolean isRaining = true;
+
+    if (isRaining) {
+      System.out.println("Bring an umbrella!");
+    }
+  }
+}
+```
+Example ini ngecek variabel isRaining yang bernilai true di dalam if, jadi pesan "Bring an umbrella!" langsung dicetak.
+
+## 5 CONTOH PENERAPAN SOURCECODE JAVA IF
 ### CONTOH 1
 ```
 // 1. Cek batas umur buat KTP
