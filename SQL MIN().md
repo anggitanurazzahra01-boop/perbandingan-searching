@@ -52,7 +52,7 @@ Kalau aku mau nyari nilai terkecil untuk masing-masing kategori atau kelompok se
 
 ### CONTOH 1
 ```
-1. MIN() dasar dengan alias: Mencari harga sewa kamar kos paling murah
+--1. MIN() dasar dengan alias: Mencari harga sewa kamar kos paling murah
 SELECT MIN(harga_bulanan) AS SewaTermurah
 FROM kamar_kos;
 ```
@@ -60,7 +60,7 @@ Contoh ini source code SQL buat ngambil harga sewa kos paling murah dari tabel k
 
 ### CONTOH 2
 ```
-2. MIN() dengan WHERE: Mencari durasi panggilan paling singkat yang statusnya sudah selesai
+--2. MIN() dengan WHERE: Mencari durasi panggilan paling singkat yang statusnya sudah selesai
 SELECT MIN(durasi_detik) AS PanggilanTersingkat
 FROM log_telepon
 WHERE status = 'Selesai';
@@ -69,7 +69,7 @@ Contoh ini source code SQL buat nyari durasi panggilan paling singkat dari log_t
 
 ### CONTOH 3
 ```
-3. MIN() pada kolom teks: Mencari nama produk yang paling awal secara abjad
+--3. MIN() pada kolom teks: Mencari nama produk yang paling awal secara abjad
 SELECT MIN(nama_produk) AS ProdukPertamaAbjad
 FROM katalog_toko;
 ```
@@ -77,7 +77,7 @@ Contoh ini source code SQL buat ngambil nama produk paling awal secara urutan ab
 
 ### CONTOH 4
 ```
-4. MIN() pada kolom tanggal: Mencari tanggal pendaftaran paling awal di tabel member
+--4. MIN() pada kolom tanggal: Mencari tanggal pendaftaran paling awal di tabel member
 SELECT MIN(tanggal_daftar) AS MemberPalingLama
 FROM data_member;
 ```
@@ -85,7 +85,7 @@ Contoh ini source code SQL buat nyari tanggal pendaftaran paling awal (paling la
 
 ### CONTOH 5
 ```
-5. MIN() dengan GROUP BY: Mencari nilai kuis terendah untuk masing-masing kelas
+--5. MIN() dengan GROUP BY: Mencari nilai kuis terendah untuk masing-masing kelas
 SELECT kelas, MIN(nilai_kuis) AS NilaiTerendah
 FROM hasil_kuis
 GROUP BY kelas;
