@@ -44,7 +44,7 @@ jadi buat tipe data teks, kita cuma bisa pake == dan !=. Dart itu peka huruf bes
 
 - hasil positif kalau teks pertama urutannya belakangan.
 
-### - Dart Comparison
+### - Dart Logical
 
 jadi Operator ini dipake buat ngegabungin atau ngebalik beberapa kondisi true/false sekaligus. syaratnya input yang digabung harus berupa nilai bool, dan hasil akhirnya juga pasti bool.
 
