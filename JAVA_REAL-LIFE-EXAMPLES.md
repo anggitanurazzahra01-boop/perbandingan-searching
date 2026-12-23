@@ -53,6 +53,7 @@ public class RealPintu {
   }
 }
 ```
+Contoh ini source code Java buat mencocokkan input pin dengan 1337 pakai if...else supaya pintu terbuka jika benar atau ditolak jika salah.
 
 ### CONTOH 2 (CEK ANGKA)
 ```
@@ -70,6 +71,7 @@ public class RealAngka {
   }
 }
 ```
+Contoh ini source code Java buat mengklasifikasikan nilai x ke positif, negatif, atau nol lewat rantai if...else if...else.
 
 ### CONTOH 3 (UMUR PEMILU)
 ```
@@ -85,6 +87,7 @@ public class RealPemilu {
   }
 }
 ```
+Contoh ini source code Java buat ngecek apakah umur sudah mencapai batas minimum 17 tahun buat ikut pemilu.
 
 ### CONTOH 4 (PEMILU + KEWARGANEGARAAN)
 ```
@@ -101,6 +104,7 @@ public class RealSyaratPemilu {
   }
 }
 ```
+Contoh ini source code Java buat memvalidasi syarat pemilu bertingkat pakai nested if (cek umur >= 17 dulu, lalu cek status wni).
 
 ### CONTOH 5 (KONTROL AKSES SISTEM)
 ```
@@ -118,3 +122,4 @@ public class RealAksesSistem {
   }
 }
 ```
+Contoh ini source code Java buat mengatur izin masuk sistem dengan menggabungkan && dan || pada loggedIn, isAdmin, serta securityLevel <= 2.
