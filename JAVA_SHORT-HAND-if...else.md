@@ -8,5 +8,74 @@ Kelas			: 3-C
 
 Nim			: 1251170027
 
-## MATERI JAVA = JAVA (if-else)
+## MATERI JAVA = JAVA (short hand if...else)
 ### pengertian
+Jadi ternary operator itu cara ringkas nulis if...else dalam satu baris pakai pola kondisi ? nilaiTrue : nilaiFalse. Tujuannya biar keputusan simpel nggak makan banyak baris.
+
+Hasilnya bisa langsung disimpan ke variabel atau dikirim ke println(), dan di W3Schools juga ada contoh menumpuknya buat beberapa cabang. Tetap pakai seperlunya aja karena kalau terlalu panjang malah bikin pusing dibaca.
+
+- Tiga bagian wajib: kondisi boolean di depan, nilai jika true setelah ?, dan nilai jika false setelah :.
+
+- Bisa langsung di assign: sangat pas untuk mengisi nilai variabel atau argumen cetak tanpa menulis blok { } berulang.
+
+- Batasi rantai bersarang: menumpuk ternary untuk banyak cabang emang bisa, tapi sering menurunkan keterbacaan kode.
+
+## 5 CONTOH PENERAPAN SOURCE CODE SHORT HAND if...else
+### CONTOH 1 (STATUS KELULUSAN)
+```
+/ 1. Status kelulusan
+public class TernaryLulus {
+  public static void main(String[] args) {
+    int nilai = 80;
+    String hasil = (nilai >= 75) ? "Lulus" : "Remedial";
+    System.out.println(hasil);
+  }
+}
+```
+
+### CONTOH 2 (CETAK GENAP/GANJIL LANGSUNG)
+```
+// 2. Cetak genap/ganjil langsung
+public class TernaryGenap {
+  public static void main(String[] args) {
+    int angka = 9;
+    System.out.println((angka % 2 == 0) ? "Genap" : "Ganjil");
+  }
+}
+```
+
+### CONTOH 3 (TARIF PARKIR)
+```
+// 3. Tarif parkir
+public class TernaryParkir {
+  public static void main(String[] args) {
+    boolean mobil = true;
+    int tarif = mobil ? 5000 : 2000;
+    System.out.println(tarif);
+  }
+}
+```
+
+### CONTOH 4 (SYARAT SIM)
+```
+// 4. Syarat SIM
+public class TernarySim {
+  public static void main(String[] args) {
+    int umur = 16;
+    String status = (umur >= 17) ? "Boleh" : "Belum boleh";
+    System.out.println(status);
+  }
+}
+```
+
+### CONTOH 5 (NESTED TERNARY SUHU)
+```
+// 5. Nested ternary suhu
+public class TernarySuhu {
+  public static void main(String[] args) {
+    int suhu = 26;
+    String label = (suhu < 20) ? "Dingin" : (suhu <= 28) ? "Nyaman" : "Panas";
+    System.out.println(label);
+  }
+}
+```
