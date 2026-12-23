@@ -81,48 +81,68 @@ Buat ngegabungin beberapa syarat sekaligus atau ngebalik sebuah kondisi:
 ## 5 Contoh Kode Java 
 
 ```
-// 1. If - Else If - Else: contoh Konversi nilai ujian ke grade huruf
-int nilai = 82;
-if (nilai >= 85) {
-  System.out.println("Grade A - Sangat Baik");
-} else if (nilai >= 75) {
-  System.out.println("Grade B - Baik");
-} else {
-  System.out.println("Grade C - Perlu Remedial");
-}
-
-// 2. Ternary Operator: contoh Cek angka kelipatan 5 dalam satu baris
-int angka = 25;
-String hasil = (angka % 5 == 0) ? "Kelipatan 5" : "Bukan kelipatan 5";
-System.out.println(angka + " -> " + hasil);
-
-// 3. Nested If: cotnoh Pesan makanan online (cek toko buka dulu, baru cek jarak)
-boolean tokoBuka = true;
-int jarakKm = 4;
-if (tokoBuka) {
-  if (jarakKm <= 5) {
-    System.out.println("Pesanan bisa diantar kurir.");
-  } else {
-    System.out.println("Jarak terlalu jauh untuk kurir.");
+// 1. If - Else If - Else: contoh konversi nilai ujian ke grade huruf
+public class CekGrade {
+  public static void main(String[] args) {
+    int nilai = 82;
+    if (nilai >= 85) {
+      System.out.println("Grade A - Sangat Baik");
+    } else if (nilai >= 75) {
+      System.out.println("Grade B - Baik");
+    } else {
+      System.out.println("Grade C - Perlu Remedial");
+    }
   }
-} else {
-  System.out.println("Maaf, toko sedang tutup.");
 }
 
-// 4. Operator Logika && dan !: contoh syarat pinjam buku di perpustakaan
-boolean kartuAktif = true;
-boolean adaDenda = false;
-if (kartuAktif && !adaDenda) {
-  System.out.println("Silakan pinjam buku.");
-} else {
-  System.out.println("Belum bisa meminjam buku.");
+// 2. Ternary Operator: contoh cek angka kelipatan 5 dalam satu baris
+public class CekKelipatan {
+  public static void main(String[] args) {
+    int angka = 25;
+    String hasil = (angka % 5 == 0) ? "Kelipatan 5" : "Bukan kelipatan 5";
+    System.out.println(angka + " -> " + hasil);
+  }
+}
+
+// 3. Nested If: contoh pesan makanan online (cek toko buka dulu, baru cek jarak)
+public class PesanMakanan {
+  public static void main(String[] args) {
+    boolean tokoBuka = true;
+    int jarakKm = 4;
+    if (tokoBuka) {
+      if (jarakKm <= 5) {
+        System.out.println("Pesanan bisa diantar kurir.");
+      } else {
+        System.out.println("Jarak terlalu jauh untuk kurir.");
+      }
+    } else {
+      System.out.println("Maaf, toko sedang tutup.");
+    }
+  }
+}
+
+/// 4. Operator Logika && dan !: Syarat pinjam buku di perpustakaan
+public class PinjamBuku {
+  public static void main(String[] args) {
+    boolean kartuAktif = true;
+    boolean adaDenda = false;
+    if (kartuAktif && !adaDenda) {
+      System.out.println("Silakan pinjam buku.");
+    } else {
+      System.out.println("Belum bisa meminjam buku.");
+    }
+  }
 }
 
 // 5. Operator Logika ||: Promo tiket bioskop (pelajar atau hari Rabu)
-boolean isPelajar = false;
-boolean hariRabu = true;
-if (isPelajar || hariRabu) {
-  System.out.println("Selamat! Dapat harga tiket promo.");
-} else {
-  System.out.println("Berlaku harga tiket normal.");
+public class PromoBioskop {
+  public static void main(String[] args) {
+    boolean isPelajar = false;
+    boolean hariRabu = true;
+    if (isPelajar || hariRabu) {
+      System.out.println("Selamat! Dapat harga tiket promo.");
+    } else {
+      System.out.println("Berlaku harga tiket normal.");
+    }
+  }
 }
