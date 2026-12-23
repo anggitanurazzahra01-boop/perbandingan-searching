@@ -25,7 +25,19 @@ Jadi operator ini dipake buat ngegabungin atau ngebalik beberapa kondisi true/fa
 
 > - pada ||, kalo kondisi kiri sudah true, kondisi kanan langsung di skip (karena hasil akhirnya pasti true).
 
-## 5 CONTOH KODE
+### Example DART Logical
+```
+void main() {
+  int age = 25;
+  bool hasTicket = true;
+
+  print(age >= 18 && hasTicket);
+  print(age >= 30 && hasTicket);
+}
+```
+Example ini ngegabungin syarat umur sama kepemilikan tiket pakai operator && (AND); yang pertama true karena keduanya terpenuhi, sedangkan yang kedua false karena age >= 30 nggak lolos.
+
+## 5 CONTOH PENERAPAN SOURCECODE DART LOGICAL
 
 ### CONTOH 1
 ```
