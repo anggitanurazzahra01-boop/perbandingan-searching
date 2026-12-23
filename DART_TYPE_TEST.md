@@ -46,6 +46,7 @@ void main() {
     print("Panjang teks: ${data.length}");
   }
 ```
+Contoh ini source code Dart buat mastiin data bertipe String pakai is, lalu langsung membaca panjang teksnya lewat .length (ku-tutup kurung kurawal } di akhir biar valid saat di-compile).
 
 ### CONTOH 2
 ```
@@ -55,6 +56,7 @@ void main() {
   print(angka is int); // true
 }
 ```
+Contoh ini source code Dart buat ngecek apakah isi variabel Object bernama angka adalah int pakai operator is.
 
 ### CONTOH 3
 ```
@@ -64,6 +66,7 @@ void main() {
   print(nilai is! double); // true
 }
 ```
+Contoh ini source code Dart buat mastiin nilai bukan bertipe double pakai operator is!.
 
 ### CONTOH 4
 ```
@@ -74,6 +77,7 @@ void main() {
   print(teksAsli.toUpperCase()); // CATATAN BELAJAR
 }
 ```
+Contoh ini source code Dart buat mengubah paksa tipe teksObj dari Object ke String pakai as, lalu memanggil .toUpperCase().
 
 ### CONTOH 5
 ```
@@ -86,3 +90,4 @@ void main() {
   }
 }
 ```
+Contoh ini source code Dart buat mengecek dulu tipe campuran dengan is double sebelum di-casting dengan as, biar program nggak error saat runtime.
