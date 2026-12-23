@@ -21,7 +21,23 @@ Hal yang paling sering bikin bingung di awal itu tanda baca di ujung if. Kalau k
 
 - Posisi terikat: else harus langsung mengikuti penutup blok if atau else if tanpa disisipi kode bebas di antaranya.
 
-## 5 CONTOH PENERAPAN ELSE
+### Example JAVA else
+```
+public class JavaElseExample {
+  public static void main(String[] args) {
+    boolean isRaining = false;
+
+    if (isRaining) {
+      System.out.println("Bring an umbrella!");
+    } else {
+      System.out.println("No rain today, no need for an umbrella!");
+    }
+  }
+}
+```
+Example ini nyiapin cabang cadangan lewat else, jadi karena isRaining bernilai false, program ngeluarin pesan tidak perlu payung.
+
+## 5 CONTOH PENERAPAN SOURCECODE JAVA ELSE
 
 ### CONTOH 1 (CEK KELULUSAN UJIAN)
 ```
