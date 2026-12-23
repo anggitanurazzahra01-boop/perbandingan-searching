@@ -23,7 +23,19 @@ Jadi operator ini dipakai buat ngecek atau memastikan tipe data asli dari suatu 
 
 > NOTED!!: as bukan buat ngubah isi atau nilai data. 
 
-## contoh 5 kode
+### Example DART Type Test
+```
+void main() {
+  Object value = 42;
+
+  print(value is int);
+  print(value is String);
+  print(value is num);
+}
+```
+Example ini ngecek tipe asli dari value bertipe Object yang isinya 42 pakai is; hasilnya true buat int dan num, tapi false buat String.
+
+## 5 CONTOH PENERAPAN SOURCECODE DART TYPE TEST
 
 ### CONTOH 1
 ```
