@@ -41,7 +41,23 @@ jadi buat tipe data teks, kita cuma bisa pake == dan !=. Dart itu peka huruf bes
 
 - hasil positif kalau teks pertama urutannya belakangan.
 
-## 5 contoh 
+### Example DART Comparison
+```
+void main() {
+  int x = 5;
+  int y = 3;
+
+  print(x == y);
+  print(x != y);
+  print(x > y);
+  print(x < y);
+  print(x >= 5);
+  print(y <= 2);
+}
+```
+Example ini ngebandingin x (5) dan y (3) pakai enam operator perbandingan (==, !=, >, <, >=, <=), dan tiap print() ngeluarin nilai bool sesuai hasil perbandingannya.
+
+## 5 CONTOH PENERAPAN SOURCECODE DART COMPARISON
 
 ### CONTOH 1
 ```
