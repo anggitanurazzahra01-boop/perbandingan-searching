@@ -55,6 +55,7 @@ public class CekUmurKtp {
   }
 }
 ```
+Contoh ini source code Java buat ngecek apakah umur minimal 17 pakai if, lalu mencetak pesan boleh buat KTP kalau terpenuhi.
 
 ### CONTOH 2
 ```
@@ -68,6 +69,7 @@ public class CekKodeAkses {
   }
 }
 ```
+Contoh ini source code Java buat mencocokkan nilai kode dengan 909 pakai operator == di dalam kondisi if.
 
 ### CONTOH 3
 ```
@@ -81,6 +83,7 @@ public class CekKuotaKelas {
   }
 }
 ```
+Contoh ini source code Java buat mastiin sisa tidak sama dengan 0 pakai operator != sebelum mencetak info kuota.
 
 ### CONTOH 4
 ```
@@ -95,6 +98,7 @@ public class CekModeGelap {
   }
 }
 ```
+Contoh ini source code Java buat nunjukin kondisi if bisa langsung pakai variabel boolean (modeGelap), dan baris di luar blok tetap jalan meski kondisinya false.
 
 ### CONTOH 5
 ```
@@ -109,3 +113,4 @@ public class CekPeringatanStok {
   }
 }
 ```
+Contoh ini source code Java buat menjalankan dua baris peringatan sekaligus di dalam satu blok { } saat stok kurang dari 5.
