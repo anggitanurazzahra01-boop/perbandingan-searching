@@ -68,6 +68,7 @@ void main() {
   print(nilaiku >= kkm); // true
 }
 ```
+Contoh ini source code Dart buat ngebandingin nilaiku sama kkm pakai >= buat mastiin nilai ujian sudah memenuhi syarat lulus.
 
 ### CONTOH 2
 ```
@@ -78,6 +79,7 @@ void main() {
   print(inputPass == passAsli); // true
 }
 ```
+Contoh ini source code Dart buat ngecek apakah teks inputPass sama persis dengan passAsli pakai operator ==.
 
 ### CONTOH 3
 ```
@@ -87,6 +89,7 @@ void main() {
   print(stok != 0); // false
 }
 ```
+Contoh ini source code Dart buat mastiin jumlah stok tidak sama dengan 0 pakai operator !=.
 
 ### CONTOH 4
 ```
@@ -96,6 +99,7 @@ void main() {
   print(umurku < 25); // true
 }
 ```
+Contoh ini source code Dart buat ngebandingin umurku dengan batas 25 pakai operator <.
 
 ### CONTOH 5
 ```
@@ -106,3 +110,4 @@ void main() {
   print(nama1.compareTo(nama2) > 0); // true (B setelah A)
 }
 ```
+Contoh ini source code Dart buat ngebandingin urutan abjad antara nama1 dan nama2 lewat compareTo() lalu mengecek hasilnya lebih besar dari 0.
