@@ -48,7 +48,7 @@ Enaknya lagi, baris yang isinya NULL bakal otomatis diabaikan sama MIN(), jadi a
 - Gabung GROUP BY:
 Kalau aku mau nyari nilai terkecil untuk masing-masing kategori atau kelompok secara terpisah (bukan cuma satu hasil buat seluruh tabel), aku tinggal tambahin GROUP BY nama_kolom_kategori.
 
-## 5 Contoh SQL (MAX())
+## 5 CONTOH PENERAPAN SOURCECODE SQL MIN()
 
 ### CONTOH 1
 ```
