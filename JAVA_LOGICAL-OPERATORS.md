@@ -18,6 +18,22 @@ Jadi operator logika itu dipakai di dalam kondisi if, else if, atau else buat me
 
 - ! (NOT): membalik nilai boolean secara langsung—dari true menjadi false, atau dari false menjadi true.
 
+### Example JAVA logical operators
+```
+public class JavaLogicalExample {
+  public static void main(String[] args) {
+    int a = 200;
+    int b = 33;
+    int c = 500;
+
+    if (a > b && c > a) {
+      System.out.println("Both conditions are true");
+    }
+  }
+}
+```
+Example ini ngegabungin dua perbandingan (a > b dan c > a) pakai &&, dan karena keduanya benar, "Both conditions are true" tercetak.
+
 ## 5 CONTOH PENERAPAN SOURCECODE LOGICAL OPERATORS
 ### CONTOH 1 (AND &&)
 ```
