@@ -13,7 +13,7 @@ Nim			: 1251170027
 
 Jadi operator ini dipake buat ngegabungin atau ngebalik beberapa kondisi true/false sekaligus. Syaratnya input yang digabung harus berupa nilai bool, dan hasil akhirnya juga pasti bool. jadi ada tiga jenis: && (AND, wajib benar semua), || (OR, cukup salah satu yang benar), dan ! (NOT, buat ngebalik true jadi false atau sebaliknya). Di Dart, && dan || itu pintar (short-circuit): kalau kondisi pertama udah cukup nentuin hasil akhir, kondisi kedua langsung dilewati.
 
-### Ketentuan dan 
+### Ketentuan dan simbol
 - && (and): ini itu semua kondisi wajib true. Kalau ada satu aja yang false, hasil akhirnya langsung false. jadi cocok buat syarat yang ketat (contoh: harus punya kartu anggota (dan) tidak punya denda).
 
 - || (or): kalo ini cukup minimal satu kondisi aja yang true, hasil akhirnya langsung true. Baru bakal false kalau semuanya salah. cocok buat syarat alternatif (contoh: dapat diskon kalau member (atau) belanja di atas 100 ribu).
