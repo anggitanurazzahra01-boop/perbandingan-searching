@@ -56,6 +56,7 @@ Kalau aku mau nyari nilai terbesar untuk masing-masing kategori atau kelompok se
 SELECT MAX(ipk) AS IpkTerbaik
 FROM data_wisudawan;
 ```
+Contoh ini source code SQL buat ngambil nilai IPK paling tinggi dari tabel data_wisudawan, terus ngasih nama kolom hasil pakai alias IpkTerbaik.
 
 ### CONTOH 2
 ```
@@ -64,6 +65,7 @@ SELECT MAX(gaji_pokok) AS GajiTertinggiIT
 FROM data_karyawan
 WHERE divisi = 'IT';
 ```
+Contoh ini source code SQL buat nyari gaji pokok tertinggi di tabel data_karyawan, tapi disaring dulu pakai WHERE khusus yang divisinya 'IT'.
 
 ### CONTOH 3
 ```
@@ -71,6 +73,7 @@ WHERE divisi = 'IT';
 SELECT MAX(nama_kota) AS KotaTerakhirAbjad
 FROM daftar_cabang;
 ```
+Contoh ini source code SQL buat ngambil nama kota yang posisinya paling akhir secara urutan abjad dari tabel daftar_cabang.
 
 ### CONTOH 4
 ```
@@ -78,6 +81,7 @@ FROM daftar_cabang;
 SELECT MAX(tanggal_transaksi) AS TransaksiTerbaru
 FROM pesanan_online;
 ```
+Contoh ini source code SQL buat nyari tanggal transaksi paling baru (paling akhir) di tabel pesanan_online.
 
 ### CONTOH 5
 ```
@@ -86,3 +90,4 @@ SELECT merek, MAX(kapasitas_mah) AS BateraiTerbesar
 FROM katalog_hp
 GROUP BY merek;
 ```
+Contoh ini source code SQL buat ngelompokin data per merek lalu ngitung kapasitas baterai terbesar di masing-masing merek HP.
