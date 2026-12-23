@@ -58,6 +58,7 @@ public class NestedUjian {
   }
 }
 ```
+Contoh ini source code Java buat ngecek kehadiran dulu (hadir >= 75), baru di dalamnya ngecek status pelunasan administrasi sebelum mengizinkan ikut ujian.
 
 ### CONTOH 2 (CEK LOGIN BERTINGKAT)
 ```
@@ -76,6 +77,7 @@ public class NestedLogin {
   }
 }
 ```
+Contoh ini source code Java buat memvalidasi username dulu sebelum memeriksa password, dan kalau password gagal langsung mencetak "Password salah.".
 
 ### CONTOH 3 (PROMO MEMBER)
 ```
@@ -92,6 +94,7 @@ public class NestedPromo {
   }
 }
 ```
+Contoh ini source code Java buat mengaktifkan diskon bertingkat: harus berstatus member dulu, lalu belanja minimal 100000.
 
 ### CONTOH 4 (SYARAT WAHANA)
 ```
@@ -108,6 +111,7 @@ public class NestedWahana {
   }
 }
 ```
+Contoh ini source code Java buat ngecek batas umur minimal (12) di luar dan tinggi badan (140) di dalam sebelum membolehkan naik wahana.
 
 ### CONTOH 5 (PINJAM BUKU)
 ```
@@ -124,3 +128,4 @@ public class NestedPerpus {
   }
 }
 ```
+Contoh ini source code Java buat memastikan kartu anggota aktif terlebih dahulu, lalu mengecek denda == 0 sebelum mengizinkan peminjaman buku.
