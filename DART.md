@@ -14,19 +14,17 @@ jadi materi ini ngebahas tiga jenis operator penting di Dart yang sering banget 
 
 ### - Dart Comparison
 
-1. Comparison Operators (Operator Perbandingan)
-
 Tugas utamanya itu ngebandingin dua nilai, terus ngasih jawaban berupa tipe data bool yang cuma punya dua kemungkinan yaitu true atau false.
 
 ### 6 Simbol Utama yang Wajib Hafal:
 
-== (sama dengan): bernilai true kalau kedua nilainya sama. (Hati-hati jangan ketuker sama = tunggal yang dipakai buat ngisi nilai ke variabel).
+- == (sama dengan): itu artinya bernilai true kalau kedua nilainya sama.
 
-!= (tidak sama dengan): kebalikan dari ==, bernilai true kalau kedua nilainya beda.
+- != (tidak sama dengan): kebalikan dari ==, bernilai true kalau kedua nilainya beda.
 
-> (lebih besar dari) dan < (lebih kecil dari).
+- (>) (lebih besar dari) dan < (lebih kecil dari).
 
->= (lebih besar atau sama dengan) dan <= (lebih kecil atau sama dengan).
+- (>=) (lebih besar atau sama dengan) dan <= (lebih kecil atau sama dengan).
 
 Bisa Disimpan ke Variabel bool: Hasil perbandingan nggak harus langsung ditaruh di dalam if. Kita bisa nyimpen hasilnya ke variabel bool (misal bool lulus = nilai >= 75;) biar kodenya lebih rapi dan gampang dipakai ulang di bagian lain.
 
