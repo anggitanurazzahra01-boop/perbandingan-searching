@@ -56,6 +56,7 @@ public class KonversiGrade {
   }
 }
 ```
+Contoh ini source code Java buat mengubah angka nilai jadi huruf mutu secara berurutan, dan karena 84 lolos di nilai >= 75, output-nya "B".
 
 ### CONTOH 2 (KODE LAMPU LALU LINTAS)
 ```
@@ -73,6 +74,7 @@ public class LampuLaluLintas {
   }
 }
 ```
+Contoh ini source code Java buat mencocokkan angka kode ke aturan lampu lalu lintas, sehingga kode = 2 mencetak "Kuning: hati-hati.".
 
 ### CONTOH 3 (LEVEL BATERAI)
 ```
@@ -90,6 +92,7 @@ public class LevelBaterai {
   }
 }
 ```
+contoh ini source code Java buat mengelompokkan persentase baterai ke tiga kategori, dan karena 45 berada di atas 20, blok else if mencetak "Sedang.".
 
 ### CONTOH 4 (TANDA BILANGAN)
 ```
@@ -108,6 +111,7 @@ public class TandaBilangan {
 }
 
 ```
+Contoh ini source code Java buat membedakan angka positif, negatif, dan nol; karena angka bernilai 0, cabang else yang mencetak "Nol.".
 
 ### CONTOH 5 (KATEGORI SUHU)
 ```
@@ -125,3 +129,4 @@ public class KategoriSuhu {
   }
 }
 ```
+Contoh ini source code Java buat menentukan label suhu ruangan, dan karena 31 melewati batas <= 28, bagian else mencetak "Panas.".
