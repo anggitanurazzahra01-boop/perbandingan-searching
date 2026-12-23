@@ -48,6 +48,7 @@ void main() {
   print(hadirCukup && lunasAdmin); // true
 }
 ```
+Contoh ini source code Dart buat ngecek syarat ikut ujian pakai operator &&, yang baru menghasilkan true kalau kehadiran cukup dan administrasi lunas.
 
 ### CONTOH 2
 ```
@@ -58,6 +59,7 @@ void main() {
   print(isMember || belanja >= 100000); // true
 }
 ```
+Contoh ini source code Dart buat ngecek kelayakan diskon pakai operator ||, cukup salah satu syarat (member atau belanja minimal 100rb) yang terpenuhi.
 
 ### CONTOH 3
 ```
@@ -67,6 +69,7 @@ void main() {
   print(!tokoTutup); // true
 }
 ```
+Contoh ini source code Dart buat membalik nilai tokoTutup pakai operator ! supaya ketahuan tokonya sedang buka.
 
 ### CONTOH 4
 ```
@@ -78,6 +81,7 @@ void main() {
   print(punyaKartu && (aslab || adaJadwal)); // true
 }
 ```
+Contoh ini source code Dart buat ngecek akses lab dengan menggabungkan && dan ||, mewajibkan punya kartu sekaligus berstatus aslab atau punya jadwal.
 
 ### CONTOH 5
 ```
@@ -88,3 +92,4 @@ void main() {
   print(akunAktif && !punyaDenda); // true
 }
 ```
+Contoh ini source code Dart buat ngecek izin pinjam buku dengan memadukan && dan ! agar akun aktif dan bebas denda.
