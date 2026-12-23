@@ -20,6 +20,21 @@ Hasilnya bisa langsung disimpan ke variabel atau dikirim ke println(), dan di W3
 
 - Batasi rantai bersarang: menumpuk ternary untuk banyak cabang emang bisa, tapi sering menurunkan keterbacaan kode.
 
+### Example JAVA short hand
+```
+public class JavaShorthandExample {
+  public static void main(String[] args) {
+    int time = 20;
+    if (time < 18) {
+      System.out.println("Good day.");
+    } else {
+      System.out.println("Good evening.");
+    }
+  }
+}
+```
+Example ini ngecek jam 20 terhadap batas 18 (di potongan yang kamu tempel masih ditulis dalam bentuk blok if...else standar), dan karena 20 < 18 itu false, bagian else yang mencetak "Good evening.".
+
 ## 5 CONTOH PENERAPAN SOURCE CODE SHORT HAND if...else
 ### CONTOH 1 (STATUS KELULUSAN)
 ```
