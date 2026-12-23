@@ -10,3 +10,83 @@ Nim			: 1251170027
 
 ## MATERI DART = DART COMPARISON
 ### pengertian
+
+jadi operator ini tuh kayak "juri" yang tugasnya ngebandingin dua nilai dan ngasih jawaban pasti berupa bool (true atau false). Ini kepake banget pas aku butuh bikin kondisi di if atau perulangan. Operatornya ada 6: == (sama dengan), != (nggak sama dengan), > (lebih besar), < (lebih kecil), >= (lebih besar atau sama dengan), dan <= (lebih kecil atau sama dengan). Khusus buat ngebandingin urutan huruf atau teks (string), aku biasa pakai .compareTo().
+
+### 6 Simbol Utama yang Wajib Hafal:
+
+- == (sama dengan): itu artinya bernilai true kalau kedua nilainya sama.
+
+- != (tidak sama dengan): kebalikan dari ==, bernilai true kalau kedua nilainya beda.
+
+- (>) (lebih besar dari) dan < (lebih kecil dari).
+
+- (>=) (lebih besar atau sama dengan) dan <= (lebih kecil atau sama dengan).
+
+### Bisa Disimpan ke Variabel bool
+
+jadi hasil perbandingan nggak harus langsung ditaruh di dalam if. kita bisa nyimpen hasilnya ke variabel bool (misal bool lulus = nilai >= 75;) biar kodenya lebih rapi dan gampang dipakai ulang di bagian lain.
+
+### Kalo perbandingan Angka (int vs double)
+
+jadi di Dart, angka bulat kayak 10 (int) dan angka desimal kayak 10.0 (double) dianggap sama nilainya saat dibandingkan pakai ==.
+
+### Aturan Khusus Buat Teks (String)
+
+jadi buat tipe data teks, kita cuma bisa pake == dan !=. Dart itu peka huruf besar kecil, jadi 'anggi' dan 'Anggi' dianggap beda. Kita juga nggak bisa pakai < atau > di String karena bakal error. Kalo mau ngecek urutan abjad dua teks, pake method compareTo():
+
+- hasil negatif kalau teks pertama urutannya lebih dulu di abjad.
+
+- hasil 0 kalau kedua teks sama persis.
+
+- hasil positif kalau teks pertama urutannya belakangan.
+
+## 5 contoh 
+
+### CONTOH 1
+```
+// 1. Cek apakah nilai ujianku sudah memenuhi KKM (>=)
+void main() {
+  int nilaiku = 82;
+  int kkm = 75;
+  print(nilaiku >= kkm); // true
+}
+```
+
+### CONTOH 2
+```
+// 2. Cek apakah password yang diketik cocok (==)
+void main() {
+  String inputPass = "kopi123";
+  String passAsli = "kopi123";
+  print(inputPass == passAsli); // true
+}
+```
+
+### CONTOH 3
+```
+// 3. Cek apakah stok barang belum habis (!=)
+void main() {
+  int stok = 0;
+  print(stok != 0); // false
+}
+```
+
+### CONTOH 4
+```
+// 4. Cek apakah umurku lebih muda dari batas maksimal (<)
+void main() {
+  int umurku = 20;
+  print(umurku < 25); // true
+}
+```
+
+### CONTOH 5
+```
+// 5. Bandingin urutan abjad dua nama pakai compareTo()
+void main() {
+  String nama1 = "Budi";
+  String nama2 = "Andi";
+  print(nama1.compareTo(nama2) > 0); // true (B setelah A)
+}
+```
