@@ -26,72 +26,74 @@ Tugas utamanya itu ngebandingin dua nilai, terus ngasih jawaban berupa tipe data
 
 - (>=) (lebih besar atau sama dengan) dan <= (lebih kecil atau sama dengan).
 
-Bisa Disimpan ke Variabel bool: Hasil perbandingan nggak harus langsung ditaruh di dalam if. Kita bisa nyimpen hasilnya ke variabel bool (misal bool lulus = nilai >= 75;) biar kodenya lebih rapi dan gampang dipakai ulang di bagian lain.
+### Bisa Disimpan ke Variabel bool
 
-Perbandingan Angka (int vs double): Di Dart, angka bulat kayak 10 (int) dan angka desimal kayak 10.0 (double) dianggap sama nilainya saat dibandingkan pakai ==.
+jadi hasil perbandingan nggak harus langsung ditaruh di dalam if. kita bisa nyimpen hasilnya ke variabel bool (misal bool lulus = nilai >= 75;) biar kodenya lebih rapi dan gampang dipakai ulang di bagian lain.
 
-Aturan Khusus Buat Teks (String): Buat tipe data teks, kita cuma bisa pakai == dan !=. Dart itu peka huruf besar-kecil (case-sensitive), jadi 'admin' dan 'Admin' dianggap beda. Kita juga nggak bisa pakai < atau > di String karena bakal error. Kalau mau ngecek urutan abjad dua teks, pakai method compareTo():
+### Kalo perbandingan Angka (int vs double)
 
-Hasil negatif kalau teks pertama urutannya lebih dulu di abjad.
+jadi di Dart, angka bulat kayak 10 (int) dan angka desimal kayak 10.0 (double) dianggap sama nilainya saat dibandingkan pakai ==.
 
-Hasil 0 kalau kedua teks sama persis.
+### Aturan Khusus Buat Teks (String)
 
-Hasil positif kalau teks pertama urutannya belakangan.
+jadi buat tipe data teks, kita cuma bisa pake == dan !=. Dart itu peka huruf besar kecil, jadi 'anggi' dan 'Anggi' dianggap beda. Kita juga nggak bisa pakai < atau > di String karena bakal error. Kalo mau ngecek urutan abjad dua teks, pake method compareTo():
 
-(Catatan: di urutan ASCII/Unicode, huruf kapital selalu dianggap ada di depan huruf kecil).
+- hasil negatif kalau teks pertama urutannya lebih dulu di abjad.
 
-2. Logical Operators (Operator Logika)
+- hasil 0 kalau kedua teks sama persis.
 
-Operator ini dipakai buat nggabungin atau ngebalik beberapa kondisi true/false sekaligus. Syaratnya: input yang digabung harus berupa nilai bool, dan hasil akhirnya juga pasti bool.
+- hasil positif kalau teks pertama urutannya belakangan.
 
-&& (AND): Semua kondisi wajib true. Kalau ada satu aja yang false, hasil akhirnya langsung false. Cocok buat syarat yang ketat (contoh: harus punya kartu anggota DAN tidak punya denda).
+### - Dart Comparison
 
-|| (OR): Cukup minimal satu kondisi aja yang true, hasil akhirnya langsung true. Baru bakal false kalau semuanya salah. Cocok buat syarat alternatif (contoh: dapat diskon kalau member ATAU belanja di atas 100 ribu).
+jadi Operator ini dipake buat ngegabungin atau ngebalik beberapa kondisi true/false sekaligus. syaratnya input yang digabung harus berupa nilai bool, dan hasil akhirnya juga pasti bool.
 
-! (NOT): Buat ngebalik hasil logika (!true jadi false, dan !false jadi true). Enak banget dipakai biar kondisi lebih natural dibaca, kayak if (!sudahLogin).
+- && (and): ini itu semua kondisi wajib true. Kalau ada satu aja yang false, hasil akhirnya langsung false. jadi cocok buat syarat yang ketat (contoh: harus punya kartu anggota (dan) tidak punya denda).
 
-Short-Circuit Evaluation (Evaluasi Cepat): Dart itu pintar, dia baca kondisi dari kiri ke kanan dan langsung berhenti kalau hasil akhirnya sudah ketahuan:
+- || (or): kalo ini cukup minimal satu kondisi aja yang true, hasil akhirnya langsung true. Baru bakal false kalau semuanya salah. cocok buat syarat alternatif (contoh: dapat diskon kalau member (atau) belanja di atas 100 ribu).
 
-Pada &&, kalau kondisi kiri sudah false, kondisi kanan langsung di-skip (karena hasil akhirnya pasti false).
+- ! (NOT): ini buat ngebalik hasil logika (!true jadi false, dan !false jadi true). ini bisa dipake biar kondisi lebih natural dibaca, kayak if (!sudahLogin).
 
-Pada ||, kalau kondisi kiri sudah true, kondisi kanan langsung di-skip (karena hasil akhirnya pasti true).
+- short-Circuit Evaluation (Evaluasi Cepat): jadi yang saya baca dart itu pintar, dia baca kondisi dari kiri ke kanan dan langsung berhenti kalau hasil akhirnya udah ketahuan:
 
-Ini penting banget buat ngecek variabel nullable (variabel yang boleh bernilai null) sebelum mengakses propertinya, supaya aplikasi nggak crash gara-gara null error.
+> - pada &&, kalo kondisi kiri udah false, kondisi kanan langsung di skip (karena hasil akhirnya pasti false).
 
-3. Type Test Operators (Operator Cek Tipe Data)
+> - pada ||, kalo kondisi kiri sudah true, kondisi kanan langsung di skip (karena hasil akhirnya pasti true).
 
-Kadang kita punya variabel yang tipenya masih umum banget, misalnya Object (di Dart, Object bisa nyimpan nilai apa saja selain null). Nah, operator ini dipakai buat ngecek atau memastikan tipe data aslinya pas program lagi jalan (runtime).
+### - Dart Type Test
 
-is (Cek Sesuai Tipe): Bernilai true kalau suatu nilai memang punya tipe data tersebut. Asyiknya, kalau dipakai di dalam blok if, Dart punya fitur otomatis bernama type promotion—artinya di dalam blok if itu, Dart langsung "percaya" tipe datanya sehingga kita bisa bebas pakai properti/method khusus tipe tersebut (misalnya langsung panggil .toUpperCase() untuk String) tanpa perlu konversi manual.
+jadi kadang kita punya variabel yang tipenya masih umum banget, misalnya Object (di Dart, Object bisa nyimpan nilai apa saja selain null). jadi operator ini dipakai buat ngecek atau memastikan tipe data aslinya pas program lagi jalan.
 
-is! (Cek Bukan Tipe): Kebalikan dari is, bernilai true kalau nilai tersebut bukan dari tipe data yang dimaksud.
+- is (Cek Sesuai Tipe): ini bernilai true kalau suatu nilai memang punya tipe data tersebut. biasanya kalo dipake di dalam blok if, dart punya fitur otomatis bernama type promotion artinya di dalam blok if itu, dart langsung "percaya" tipe datanya sehingga kita bisa bebas pakai properti atau method khusus tipe tersebut (misalnya langsung panggil .toUpperCase() untuk String) tanpa perlu konversi manual.
 
-as (Type Cast): Dipakai buat memaksa suatu nilai diperlakukan sebagai tipe data tertentu.
+- is! (Cek Bukan Tipe): kalo ini kebalikan dari is, bernilai true kalau nilai tersebut bukan dari tipe data yang dimaksud.
 
-Hati-hati: Kalau ternyata tipe aslinya nggak cocok, program bakal langsung crash/error saat dijalankan. Karena itu, lebih aman cek dulu pakai is sebelum menggunakannya.
+- as (Type Cast): dipake buat memaksa suatu nilai diperlakukan sebagai tipe data tertentu.
 
-Penting diingat: as bukan buat ngubah isi/nilai data. Kalau kamu punya teks '42' dan mau diubah jadi angka 42, jangan pakai as int, tapi pakai int.parse('42').
+> triggger warning!!: kalo ternyata tipe aslinya nggak cocok, program bakal langsung crash/error saat dijalankan. Karena itu, lebih aman cek dulu pakai is sebelum menggunakannya.
 
-5 Contoh Kode Dart Orisinal (Beda dari Web, Konteks Sama)
+> NOTED!!: as bukan buat ngubah isi atau nilai data. 
 
+```
+5 Contoh dari Dart Comparison, Dart Logical, Dart Type Test
 void main() {
-  // 1. Comparison: Cek tinggi minimum & bandingkan String (case-sensitive)
+  // 1. COMPARISON: Cek tinggi minimum & bandingkan String 
   int tinggi = 162;
   bool lolosTinggi = tinggi >= 160;
   String role = 'Admin';
   print('Lolos tinggi: $lolosTinggi, Role cocok: ${role == 'admin'}');
 
-  // 2. Comparison (compareTo): Cek urutan abjad nama kota
+  // 2. COMPARISON (compareTo): Cek urutan abjad nama kota
   print('Urutan jakarta vs bogor: ${'jakarta'.compareTo('bogor')}'); // > 0 (jakarta setelah bogor)
 
-  // 3. Logical (&&, ||, !): Syarat masuk lab komputer
+  // 3. LOGICAL (&&, ||, !): contoh syarat buat masuk lab komputer
   bool punyaKartu = true;
   bool jamBuka = true;
   bool adminOverride = false;
   bool terkunci = false;
   print('Akses lab: ${(punyaKartu && jamBuka) || (adminOverride && !terkunci)}');
 
-  // 4. Logical Short-Circuit: Cek panjang String nullable dengan aman
+  // 4. LOGICAL Short-Circuit: Cek panjang String nullable dengan aman
   String? nama = null;
   print('Nama valid: ${nama != null && nama.length > 3}'); // false, tidak error
 
@@ -105,3 +107,4 @@ void main() {
   int angka = int.parse('42'); // konversi nilai (bukan pakai 'as')
   print('Hasil parse + 8 = ${angka + 8}');
 }
+```
