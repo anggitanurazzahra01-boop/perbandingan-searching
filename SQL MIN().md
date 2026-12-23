@@ -14,6 +14,14 @@ Nim			: 1251170027
 Jadi dari yang aku pelajari, MIN() itu adalah salah satu fungsi bawaan di SQL yang masuk kategori fungsi agregat (fungsi yang ngerangkum banyak baris data jadi satu nilai aja). Fungsinya simpel banget: buat nyari satu nilai paling kecil, paling rendah, atau paling awal dari sebuah kolom di dalam tabel.
 
 Menurutku fungsi ini ngebantu banget. Bayangin kalau aku punya tabel berisi ribuan data produk atau transaksi, terus harus ngecek satu-satu buat nyari harga paling murah atau tanggal daftar paling lama—pasti capek banget. Nah, pakai MIN(), SQL langsung nemuin hasilnya dalam sekejap.
+
+### Example SQL min()
+```
+SELECT MIN(Price)
+FROM Products;
+```
+Example ini nunjukin cara ngambil nilai paling kecil dari kolom Price di tabel Products, jadi langsung kelihatan harga terendah yang ada di daftar produk.
+
 ### Konsep & Poin Penting 
 
 - Struktur Dasar:
