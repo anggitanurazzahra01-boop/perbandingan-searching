@@ -10,3 +10,7 @@ Nim			: 1251170027
 
 ## MATERI DART = DART TYPE TEST
 ### pengertian
+
+Jadi operator ini dipakai buat ngecek atau memastikan tipe data asli dari suatu variabel pas program lagi jalan (runtime). Soalnya kadang kita punya variabel yang tipenya masih umum banget, misalnya Object (bisa nyimpan nilai apa saja selain null). Operatornya ada 3: is (ngecek apakah tipenya sesuai), is! (ngecek apakah tipenya bukan itu), dan as (maksa ngubah/casting tipe data—tapi harus hati-hati, kalau nggak cocok bisa error).
+
+
