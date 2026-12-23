@@ -76,28 +76,36 @@ jadi kadang kita punya variabel yang tipenya masih umum banget, misalnya Object 
 
 ```
 5 Contoh dari Dart Comparison, Dart Logical, Dart Type Test
+// 1. COMPARISON: Cek tinggi minimum & bandingkan String 
 void main() {
-  // 1. COMPARISON: Cek tinggi minimum & bandingkan String 
   int tinggi = 162;
   bool lolosTinggi = tinggi >= 160;
   String role = 'Admin';
   print('Lolos tinggi: $lolosTinggi, Role cocok: ${role == 'admin'}');
+}
 
-  // 2. COMPARISON (compareTo): Cek urutan abjad nama kota
-  print('Urutan jakarta vs bogor: ${'jakarta'.compareTo('bogor')}'); // > 0 (jakarta setelah bogor)
+ // 2. Comparison (compareTo): Cek urutan abjad nama kota
+void main() {
+  print('Urutan jakarta vs bogor: ${'jakarta'.compareTo('bogor')}'); // > 0
+}
 
-  // 3. LOGICAL (&&, ||, !): contoh syarat buat masuk lab komputer
+  // 3. Logical (&&, ||, !): Syarat masuk lab komputer
+void main() {
   bool punyaKartu = true;
   bool jamBuka = true;
   bool adminOverride = false;
   bool terkunci = false;
-  print('Akses lab: ${(punyaKartu && jamBuka) || (adminOverride && !terkunci)}');
+  print('Akses lab: ${((punyaKartu && jamBuka) || adminOverride) && !terkunci}');
+}
 
-  // 4. LOGICAL Short-Circuit: Cek panjang String nullable dengan aman
+  // 4. Logical Short-Circuit: Cek panjang String nullable dengan aman
+void main() {
   String? nama = null;
   print('Nama valid: ${nama != null && nama.length > 3}'); // false, tidak error
+}
 
   // 5. Type Test (is, is!, as): Cek tipe Object & konversi String ke int
+void main() {
   Object suhu = 36.5;
   Object judul = 'algoritma';
   print('Suhu double? ${suhu is double}, bukan String? ${suhu is! String}');
