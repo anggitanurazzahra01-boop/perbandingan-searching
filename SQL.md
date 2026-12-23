@@ -35,25 +35,25 @@ trus bagian WHERE kondisi itu opsional (cuma dipakai kalau kita mau nyaring data
 
 ### 5 Contoh SQL min() dan max ()
 ```
--- 1. MIN(): nyari harga sewa kamar kos paling murah dengan alias
+1. MIN(): nyari harga sewa kamar kos paling murah dengan alias
 SELECT MIN(harga_bulanan) AS SewaTermurah
 FROM kamar_kos;
 
--- 2. MIN() dengan WHERE: nyari durasi panggilan paling singkat yang statusnya sudah selesai
+2. MIN() dengan WHERE: nyari durasi panggilan paling singkat yang statusnya sudah selesai
 SELECT MIN(durasi_detik) AS PanggilanTersingkat
 FROM log_telepon
 WHERE status = 'Selesai';
 
--- 3. MIN() pada kolom Date & GROUP BY: nyari tanggal daftar paling awal per kota asal peserta
+3. MIN() pada kolom Date & GROUP BY: nyari tanggal daftar paling awal per kota asal peserta
 SELECT MIN(tanggal_daftar) AS PendaftarPertama, kota_asal
 FROM peserta_seminar
 GROUP BY kota_asal;
 
--- 4. MAX(): nyari IPK tertinggi di tabel wisudawan dengan alias
+4. MAX(): nyari IPK tertinggi di tabel wisudawan dengan alias
 SELECT MAX(ipk) AS IpkTerbaik
 FROM data_wisudawan;
 
--- 5. MAX() dengan GROUP BY: nyari kapasitas baterai terbesar untuk masing-masing merek HP
+5. MAX() dengan GROUP BY: nyari kapasitas baterai terbesar untuk masing-masing merek HP
 SELECT MAX(kapasitas_mah) AS BateraiTerbesar, merek
 FROM katalog_hp
 GROUP BY merek;
