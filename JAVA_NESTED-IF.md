@@ -20,6 +20,26 @@ Di W3Schools juga ditekankan agar tetap rapi dan nggak menumpuk terlalu dalam. K
 
 - Kontrol kedalaman: terlalu banyak lapisan if membuat alur debugging lebih berat, jadi sebaiknya disederhanakan jika memungkinkan.
 
+### Example JAVA nested if
+```
+public class JavaNestedIfExample {
+  public static void main(String[] args) {
+    int x = 15;
+    int y = 25;
+
+    if (x > 10) {
+      System.out.println("x is greater than 10");
+
+      // Nested if
+      if (y > 20) {
+        System.out.println("y is also greater than 20");
+      }
+    }
+  }
+}
+```
+Example ini ngecek x > 10 dulu, lalu di dalamnya ada if kedua buat ngecek y > 20, sehingga kedua baris pesan cetak baru muncul kalau keduanya lolos.
+
 ## 5 CONTOH PENERAPAN SOURCECODE NESTED iF
 ### CONTOH 1 (SYARAT IKUT UJIAN)
 ```
