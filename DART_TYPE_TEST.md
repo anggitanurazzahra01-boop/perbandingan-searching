@@ -34,3 +34,43 @@ void main() {
     print("Panjang teks: ${data.length}");
   }
 ```
+
+### CONTOH 2
+```
+// 2. Pakai 'is' buat ngecek apakah variabel bertipe int
+void main() {
+  Object angka = 42;
+  print(angka is int); // true
+}
+```
+
+### CONTOH 3
+```
+// 3. Pakai 'is!' buat ngecek apakah data bukan double
+void main() {
+  Object nilai = "Seratus";
+  print(nilai is! double); // true
+}
+```
+
+### CONTOH 4
+```
+// 4. Pakai 'as' buat casting Object ke String setelah yakin tipenya
+void main() {
+  Object teksObj = "Catatan belajar";
+  String teksAsli = teksObj as String;
+  print(teksAsli.toUpperCase()); // CATATAN BELAJAR
+}
+```
+
+### CONTOH 5
+```
+// 5. Cek aman pakai 'is' sebelum 'as' biar nggak crash
+void main() {
+  Object campuran = 99.5;
+  if (campuran is double) {
+    double harga = campuran as double;
+    print("Harga: Rp$harga");
+  }
+}
+```
