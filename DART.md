@@ -1,14 +1,24 @@
-Rangkuman Dart: Comparison, Logical, & Type Test Operators
+# REMEDIAL MATA KULIAH ALGORTIMA DAN STRUKTUR DATA
+# transliterasi dokumentasi dari w3school ke bahasa pemrograman SQL
 
-Ini Materi Apa Sih?
 
-Intinya, materi ini ngebahas tiga jenis operator penting di Dart yang sering banget kepakai buat bikin syarat, ngegabungin logika, dan ngecek tipe data. Kalau kita bikin program yang punya percabangan (if/else) atau perulangan (while/for), ketiga operator ini bakal jadi "otak" yang bantu program kita buat ngambil keputusan yang tepat pas lagi jalan.
+Nama			: Anggita Nur Azzahra
+
+Kelas			: 3-C
+
+Nim			: 1251170027
+
+## MATERI DART = Dart Comparison, Dart Logical, Dart Type Test
+
+jadi materi ini ngebahas tiga jenis operator penting di Dart yang sering banget kepake buat bikin syarat, ngegabungin logika, sama ngecek tipe data. Kalau kita bikin program yang punya percabangan (if/else) atau perulangan (while/for), ketiga operator ini bakal jadi "otak" yang bantu program kita buat ngambil keputusan yang tepat pas lagi jalan.
+
+### - Dart Comparison
 
 1. Comparison Operators (Operator Perbandingan)
 
-Tugas utamanya simpel banget: ngebandingin dua nilai, terus ngasih jawaban berupa tipe data bool yang cuma punya dua kemungkinan: true (benar) atau false (salah).
+Tugas utamanya itu ngebandingin dua nilai, terus ngasih jawaban berupa tipe data bool yang cuma punya dua kemungkinan yaitu true atau false.
 
-6 Simbol Utama yang Wajib Hafal:
+### 6 Simbol Utama yang Wajib Hafal:
 
 == (sama dengan): bernilai true kalau kedua nilainya sama. (Hati-hati jangan ketuker sama = tunggal yang dipakai buat ngisi nilai ke variabel).
 
