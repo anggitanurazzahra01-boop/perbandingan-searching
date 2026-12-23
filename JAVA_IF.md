@@ -1,1 +1,97 @@
+# REMEDIAL MATA KULIAH ALGORTIMA DAN STRUKTUR DATA
+# transliterasi dokumentasi dari w3school ke bahasa pemrograman JAVA
 
+
+Nama			: Anggita Nur Azzahra
+
+Kelas			: 3-C
+
+Nim			: 1251170027
+
+## MATERI JAVA = JAVA (if)
+### pengertian
+
+Jadi kondisi dan if itu dipakai buat ngatur alur program nentuin kode mana yang jalan dan mana yang dilewati. Tiap if butuh ekspresi yang hasilnya pasti boolean (true atau false).
+
+Di halaman W3Schools juga dijelasin lewat aturan penulisan dan jebakan kecil yang sering bikin error di awal. Kalau kodenya cuma satu baris memang bisa tanpa kurung kurawal, tapi kebiasaan pakai { } jauh lebih aman biar nggak salah baca blok.
+
+- Operator perbandingan:
+  > - (<) (kurang dari)
+  > - (<=) (kurang dari atau sama dengan)
+  > - (>) (lebih besar dari)
+  > - (>=) (lebih besar atau sama dengan)
+  > - (==) (sama dengan)
+  > - (!=) (tidak sama dengan) buat nyusun syarat di dalam if.
+
+- 4 jenis pernyataan kondisi: if buat cabang utama, else buat cadangan, else if buat cek kondisi tambahan, dan switch buat memilih satu dari banyak blok alternatif.
+- Aturan case-sensitive: kata kunci if wajib ditulis huruf kecil semua; menulis If atau IF bakal langsung bikin kompilator Java gagal memproses.
+- Boolean langsung: variabel bertipe boolean bisa langsung masuk ke if (aktif) tanpa perlu ditulis == true, dan kalau nilainya false blok di dalamnya dilewati.
+- Risiko tanpa { }: kalau kurung kurawal dihilangkan, cuma baris pertama tepat setelah if yang terikat kondisi, sedangkan baris kedua dan seterusnya tetap jalan terus.
+
+## 5 CONTOH KODE
+### CONTOH 1
+```
+// 1. Cek batas umur buat KTP
+public class CekUmurKtp {
+  public static void main(String[] args) {
+    int umur = 17;
+    if (umur >= 17) {
+      System.out.println("Sudah boleh buat KTP.");
+    }
+  }
+}
+```
+
+### CONTOH 2
+```
+// 2. Cek kode akses pakai ==
+public class CekKodeAkses {
+  public static void main(String[] args) {
+    int kode = 909;
+    if (kode == 909) {
+      System.out.println("Kode cocok.");
+    }
+  }
+}
+```
+
+### CONTOH 3
+```
+// 3. Cek sisa kuota tidak kosong pakai !=
+public class CekKuotaKelas {
+  public static void main(String[] args) {
+    int sisa = 4;
+    if (sisa != 0) {
+      System.out.println("Masih ada kuota.");
+    }
+  }
+}
+```
+
+### CONTOH 4
+```
+// 4. Variabel boolean langsung di if
+public class CekModeGelap {
+  public static void main(String[] args) {
+    boolean modeGelap = false;
+    if (modeGelap) {
+      System.out.println("Mode gelap aktif.");
+    }
+    System.out.println("Halaman tetap tampil.");
+  }
+}
+```
+
+### CONTOH 5
+```
+// 5. Blok { } untuk beberapa baris kode
+public class CekPeringatanStok {
+  public static void main(String[] args) {
+    int stok = 2;
+    if (stok < 5) {
+      System.out.println("Stok menipis.");
+      System.out.println("Segera pesan ulang.");
+    }
+  }
+}
+```
