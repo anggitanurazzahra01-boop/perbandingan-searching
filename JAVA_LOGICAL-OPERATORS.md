@@ -48,6 +48,7 @@ public class LogicAnd {
   }
 }
 ```
+Contoh ini source code Java buat ngecek kelulusan dengan &&, jadi pesan "Lulus." baru dicetak kalau nilai >= 75 dan hadir >= 80 sama-sama terpenuhi.
 
 ### CONTOH 2 (OR II)
 ```
@@ -62,6 +63,7 @@ public class LogicOr {
   }
 }
 ```
+Contoh ini source code Java buat ngecek promo diskon pakai ||, cukup salah satu syarat (member atau belanja >= 100000) yang benar.
 
 ### CONTOH 3 (NOT !)
 ```
@@ -75,6 +77,7 @@ public class LogicNot {
   }
 }
 ```
+Contoh ini source code Java buat membalik nilai tutup dengan !, sehingga saat tutup bernilai false program mencetak "Toko buka.".
 
 ### CONTOH 4 ( GABUNGAN && dan II)
 ```
@@ -90,6 +93,7 @@ public class LogicGabunganA {
   }
 }
 ```
+Contoh ini source code Java buat memvalidasi hak akses dengan menggabungkan && dan || dalam tanda kurung, mewajibkan sudah login sekaligus berstatus admin atau level == 1.
 
 ### CONTOH 5 ( GABUNGAN && dan !)
 ```
@@ -104,3 +108,4 @@ public class LogicGabunganB {
   }
 }
 ```
+Contoh ini source code Java buat ngecek keamanan akun dengan && dan !, memastikan akun aktif dan tidak sedang diblokir.
