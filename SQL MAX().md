@@ -48,11 +48,11 @@ Enaknya lagi, baris yang isinya NULL bakal otomatis diabaikan sama MAX(), jadi a
 - Gabung GROUP BY:
 Kalau aku mau nyari nilai terbesar untuk masing-masing kategori atau kelompok secara terpisah (bukan cuma satu hasil buat seluruh tabel), aku tinggal tambahin GROUP BY nama_kolom_kategori.
 
-## 5 Contoh SQL (MAX())
+## 5 CONTOH PENERAPAN SOURCECODE SQL MAX()
 
 ### CONTOH 1
 ```
-1. MAX() dasar dengan alias: contoh Mencari IPK tertinggi di tabel wisudawan
+--1. MAX() dasar dengan alias: contoh Mencari IPK tertinggi di tabel wisudawan
 SELECT MAX(ipk) AS IpkTerbaik
 FROM data_wisudawan;
 ```
@@ -60,7 +60,7 @@ Contoh ini source code SQL buat ngambil nilai IPK paling tinggi dari tabel data_
 
 ### CONTOH 2
 ```
-2. MAX() dengan WHERE: contoh Mencari gaji tertinggi khusus di divisi IT
+--2. MAX() dengan WHERE: contoh Mencari gaji tertinggi khusus di divisi IT
 SELECT MAX(gaji_pokok) AS GajiTertinggiIT
 FROM data_karyawan
 WHERE divisi = 'IT';
@@ -69,7 +69,7 @@ Contoh ini source code SQL buat nyari gaji pokok tertinggi di tabel data_karyawa
 
 ### CONTOH 3
 ```
-3. MAX() pada kolom teks: contoh Mencari nama kota paling akhir secara abjad
+--3. MAX() pada kolom teks: contoh Mencari nama kota paling akhir secara abjad
 SELECT MAX(nama_kota) AS KotaTerakhirAbjad
 FROM daftar_cabang;
 ```
@@ -77,7 +77,7 @@ Contoh ini source code SQL buat ngambil nama kota yang posisinya paling akhir se
 
 ### CONTOH 4
 ```
-4. MAX() pada kolom tanggal: contoh Mencari tanggal transaksi paling baru di tabel pesanan
+--4. MAX() pada kolom tanggal: contoh Mencari tanggal transaksi paling baru di tabel pesanan
 SELECT MAX(tanggal_transaksi) AS TransaksiTerbaru
 FROM pesanan_online;
 ```
@@ -85,7 +85,7 @@ Contoh ini source code SQL buat nyari tanggal transaksi paling baru (paling akhi
 
 ### CONTOH 5
 ```
-5. MAX() dengan GROUP BY: contoh Mencari kapasitas baterai terbesar untuk masing-masing merek HP
+--5. MAX() dengan GROUP BY: contoh Mencari kapasitas baterai terbesar untuk masing-masing merek HP
 SELECT merek, MAX(kapasitas_mah) AS BateraiTerbesar
 FROM katalog_hp
 GROUP BY merek;
