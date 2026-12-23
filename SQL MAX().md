@@ -8,14 +8,14 @@ Kelas			: 3-C
 
 Nim			: 1251170027
 
-## MATERI SQL = SQL Min() 
+## MATERI SQL = SQL Max() 
 ### pengertian
 
 Jadi dari yang aku pelajari, MAX() itu adalah salah satu fungsi bawaan di SQL yang masuk kategori fungsi agregat (fungsi yang ngerangkum banyak baris data jadi satu nilai aja). Fungsinya simpel banget: buat nyari satu nilai paling besar, paling tinggi, atau paling baru dari sebuah kolom di dalam tabel.
 
 Menurutku fungsi ini ngebantu banget. Bayangin kalau aku punya tabel berisi ribuan data penjualan atau nilai mahasiswa, terus harus ngecek satu-satu buat nyari harga paling mahal atau transaksi paling terakhir—pasti capek banget. Nah, pakai MAX(), SQL langsung nemuin hasilnya dalam sekejap.
 
-### Konsep & Poin Penting yang Aku Catat
+### Konsep & Poin Penting 
 
 - Struktur Dasar:
 Cara pakainya tinggal tulis:
