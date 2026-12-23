@@ -22,6 +22,22 @@ Jadi bagian ini nunjukin penerapan kondisi tadi ke skenario sehari-hari supaya l
 
 - Validasi gabungan & keamanan: memadukan nested if (seperti umur dan kewarganegaraan) serta operator && dan || untuk hak akses sistem.
 
+### Example JAVA real life examples
+```
+public class JavaRealLifeExample {
+  public static void main(String[] args) {
+    int doorCode = 1337;
+
+    if (doorCode == 1337) {
+      System.out.println("Correct code. The door is now open.");
+    } else {
+      System.out.println("Wrong code. The door remains closed.");
+    }
+  }
+}
+```
+Example ini nerapin if...else buat verifikasi kode pintu (1337); karena cocok, pintu dianggap terbuka dan pesan sukses dicetak.
+
 ## 5 CONTOH PENERAPAN SOURCECODE JAVA REAL LIFE EXAMPLES
 ### CONTOH 1 (KODE PINTU)
 ```
