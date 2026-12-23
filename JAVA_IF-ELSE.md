@@ -20,7 +20,26 @@ Java menilai kondisinya dari atas ke bawah. Begitu ada satu cabang yang cocok, b
 
 - Blok else sebagai penutup: diletakkan di paling akhir untuk menangani semua nilai yang tidak lolos dari if maupun else if.
 
-## 5 CONTOH PENERAPAN IF-ELSE
+### Example JAVA if else
+```
+public class JavaElseIfExample {
+  public static void main(String[] args) {
+    int weather = 2; // 1 = raining, 2 = sunny, 3 = cloudy
+
+    if (weather == 1) {
+      System.out.println("Bring an umbrella.");
+    } else if (weather == 2) {
+      System.out.println("Wear sunglasses.");
+    } else {
+      System.out.println("Just go outside normally.");
+    }
+    // Outputs "Wear sunglasses."
+  }
+}
+```
+Example ini ngecek kode cuaca secara berurutan; karena weather bernilai 2, cabang else if yang jalan dan mencetak "Wear sunglasses."
+
+## 5 CONTOH PENERAPAN SOURCECODE IF-ELSE
 ### CONTOH 1 (KONVERSI NILAI KE GRADE)
 ```
 // 1. Konversi nilai ke grade
