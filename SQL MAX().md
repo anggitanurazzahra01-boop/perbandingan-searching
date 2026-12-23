@@ -15,6 +15,13 @@ Jadi dari yang aku pelajari, MAX() itu adalah salah satu fungsi bawaan di SQL ya
 
 Menurutku fungsi ini ngebantu banget. Bayangin kalau aku punya tabel berisi ribuan data penjualan atau nilai mahasiswa, terus harus ngecek satu-satu buat nyari harga paling mahal atau transaksi paling terakhir—pasti capek banget. Nah, pakai MAX(), SQL langsung nemuin hasilnya dalam sekejap.
 
+### Example SQL max()
+```
+SELECT MAX(Price)
+FROM Products;
+```
+Example ini nunjukin cara ngambil nilai paling besar dari kolom Price di tabel Products, jadi langsung kelihatan harga tertinggi di katalog.
+
 ### Konsep & Poin Penting 
 
 - Struktur Dasar:
