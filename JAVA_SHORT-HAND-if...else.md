@@ -47,6 +47,7 @@ public class TernaryLulus {
   }
 }
 ```
+contoh ini source code Java buat nentuin status kelulusan dalam satu baris pakai ternary operator, dan karena 80 >= 75, variabel hasil diisi "Lulus".
 
 ### CONTOH 2 (CETAK GENAP/GANJIL LANGSUNG)
 ```
@@ -58,6 +59,7 @@ public class TernaryGenap {
   }
 }
 ```
+Contoh ini source code Java buat ngecek paritas angka langsung di dalam System.out.println(), sehingga 9 mencetak "Ganjil".
 
 ### CONTOH 3 (TARIF PARKIR)
 ```
@@ -70,6 +72,7 @@ public class TernaryParkir {
   }
 }
 ```
+Contoh ini source code Java buat milih tarif parkir berdasarkan boolean mobil, dan karena true, nilai tarif jadi 5000.
 
 ### CONTOH 4 (SYARAT SIM)
 ```
@@ -82,6 +85,7 @@ public class TernarySim {
   }
 }
 ```
+Contoh ini source code Java buat ngecek batas umur SIM secara ringkas, dan karena 16 belum memenuhi >= 17, hasilnya "Belum boleh".
 
 ### CONTOH 5 (NESTED TERNARY SUHU)
 ```
@@ -94,3 +98,4 @@ public class TernarySuhu {
   }
 }
 ```
+Contoh ini source code Java buat menumpuk ternary operator untuk mengkategorikan suhu, dan karena 26 berada di rentang <= 28, label yang keluar "Nyaman".
