@@ -59,5 +59,5 @@ Contoh ini MariaDB buat memakai = di klausa SET pada UPDATE untuk mengubah kolom
 INSERT INTO table_name (id, x) VALUES (1, 10)
 ON DUPLICATE KEY UPDATE x = x + 5;
 ```
-Contoh ini source code MariaDB buat memakai = di ON DUPLICATE KEY UPDATE saat menangani duplikasi kunci pada INSERT.
+Contoh ini MariaDB buat memakai = di ON DUPLICATE KEY UPDATE saat menangani duplikasi kunci pada INSERT.
 
