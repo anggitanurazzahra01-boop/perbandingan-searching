@@ -71,7 +71,7 @@ Contoh ini MariaDB buat modulo bilangan bulat maupun desimal, sekaligus nunjukin
 ```
 SELECT 18014398509481984 * 18014398509481984;
 ```
-Contoh ini source code MariaDB buat nunjukin kasus overflow saat dua bilangan bulat besar dikalikan tanpa tipe DECIMAL, sehingga memicu ERROR 1690 (22003).   
+Contoh ini MariaDB buat nunjukin kasus overflow saat dua bilangan bulat besar dikalikan tanpa tipe DECIMAL, sehingga memicu ERROR 1690 (22003).   
 
 
 
