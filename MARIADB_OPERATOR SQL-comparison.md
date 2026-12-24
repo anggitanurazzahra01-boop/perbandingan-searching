@@ -20,7 +20,7 @@ Operator perbandingan di MariaDB dipakai buat ngecek hubungan antar-nilai—apak
 
 - = (sama dengan): mengembalikan 1 jika sama, 0 jika beda, NULL jika ada NULL; mengikuti collation (bawaannya case- & accent-insensitive, pakai BINARY untuk byte-by-byte), mendukung perbandingan baris, dan konversi string ke angka bisa memicu warning 1292.
 
-- >=, >, <=, <: perbandingan urutan angka, string (mengikuti collation), maupun baris (row comparisons); mengembalikan NULL jika salah satu operand NULL.
+- | >=, >, <=, <: perbandingan urutan angka, string (mengikuti collation), maupun baris (row comparisons); mengembalikan NULL jika salah satu operand NULL.
 
 - GREATEST(...) & LEAST(...): mengambil nilai terbesar atau terkecil dari minimal dua argumen; LEAST() mengembalikan NULL jika ada argumen NULL (kecuali tanggal tidak valid seperti DATE('') yang diperlakukan sebagai nol/0000-00-00 sesuai aturan dokumen).
 
@@ -34,7 +34,7 @@ Operator perbandingan di MariaDB dipakai buat ngecek hubungan antar-nilai—apak
 
 - IS (IS TRUE, IS FALSE, IS UNKNOWN): menguji nilai logika boolean dan selalu mengembalikan 1 atau 0 (berbeda dari = TRUE yang hanya cocok dengan 1).
 
-!= / <>: mengecek ketidaksamaan dua nilai (termasuk perbandingan baris), mengembalikan 1 jika beda, 0 jika sama, atau NULL jika ada NULL.
+- != / <>: mengecek ketidaksamaan dua nilai (termasuk perbandingan baris), mengembalikan 1 jika beda, 0 jika sama, atau NULL jika ada NULL.
 
 ### Example COMPARISON OPERATORS MARIADB
 ```
