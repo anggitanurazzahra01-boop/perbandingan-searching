@@ -10,12 +10,12 @@ Nim			: 1251170027
 
 ## MATERI MARIADB = MARIADB OPERATOR SQL (LOGICAL)
 ### pengertian
-jadi operator logika (logical operators) di MariaDB dipakai buat menggabungkan atau membalik nilai kebenaran dari beberapa ekspresi SQL—misalnya di kondisi WHERE atau perhitungan boolean. Hasilnya berupa 1 (benar), 0 (salah), atau NULL (tidak diketahui), tergantung aturan tiap operator saat bertemu nilai nol, bukan nol, atau NULL.
+jadi operator logika (logical operators) di MariaDB dipakai buat menggabungkan atau membalik nilai kebenaran dari beberapa ekspresi SQL misalnya di kondisi WHERE atau perhitungan boolean. Hasilnya berupa 1 (benar), 0 (salah), atau NULL (tidak diketahui), tergantung aturan tiap operator saat bertemu nilai nol, bukan nol, atau NULL.
 
 ### OPERATOR LOGIKA
 - Logical AND (AND, &&): mengembalikan 1 kalau semua operand bernilai bukan nol dan tidak NULL, 0 kalau ada satu atau lebih operand bernilai 0, selain itu NULL (misalnya 1 && NULL jadi NULL, tapi 0 && NULL tetap 0). Operator ini mendukung short-circuit evaluation.
 - Logical OR (OR, ||): mengembalikan 1 kalau ada operand yang bukan nol, 0 kalau semua operand bernilai 0, dan NULL kalau tidak ada yang bukan nol tapi ada NULL (mendukung short-circuit evaluation). note!: kalau mode PIPES_AS_CONCAT aktif, || berubah fungsi jadi penggabung string (CONCAT), dan di Oracle mode, || mengabaikan NULL (sehingga 0 || NULL jadi 0).
-- Logical NOT (NOT, !): membalik nilai kebenaran—mengembalikan 1 jika operand 0, 0 jika bukan nol, dan NULL jika operand NULL. Secara bawaan, ! punya prioritas lebih tinggi daripada NOT, kecuali flag HIGH_NOT_PRECEDENCE di SQL_MODE diaktifkan sehingga prioritas keduanya setara.
+- Logical NOT (NOT, !): membalik nilai kebenaran mengembalikan 1 jika operand 0, 0 jika bukan nol, dan NULL jika operand NULL. Secara bawaan, ! punya prioritas lebih tinggi daripada NOT, kecuali flag HIGH_NOT_PRECEDENCE di SQL_MODE diaktifkan sehingga prioritas keduanya setara.
 - Logical XOR (XOR): kependekan dari eXclusive OR. Mengembalikan NULL jika salah satu operand NULL; untuk operand non-NULL, hasilnya 1 jika jumlah operand bukan nol ganjil, dan 0 jika genap. Evaluasinya berjalan dari kiri ke kanan (contoh: 1 XOR 1 XOR 1 dihitung (1 XOR 1) dulu jadi 0, lalu 0 XOR 1 jadi 1).   
 
 ### Example LOGICAL OPERATORS MARIADB
