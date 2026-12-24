@@ -45,7 +45,7 @@ div {
   background-color: powderblue;
 }
 ```
-Contoh ini source code CSS yang langsung nyamain sama contoh kedua di screenshot-ku, buat bikin kotak div berukuran tetap 500px x 100px dengan warna powderblue.
+Contoh ini source code CSS yang langsung nyamain sama contoh diatas yaitu buat bikin kotak div berukuran tetap 500px x 100px dengan warna powderblue.
 
 ### CONTOH 2
 ```
@@ -54,7 +54,7 @@ Contoh ini source code CSS yang langsung nyamain sama contoh kedua di screenshot
   width: 100%;
 }
 ```
-Contoh ini source code CSS buat niru gambaran elemen 70px dan 100% di materi, cocok kalau aku mau bikin header atau banner yang lebarnya ngikutin penuh wadah.
+Contoh ini source code CSS buat niru gambaran elemen 70px dan 100% di materi, cocok kalau mau bikin header atau banner yang lebarnya ngikutin penuh wadah.
 
 ### CONTOH 3
 ```
@@ -63,7 +63,7 @@ img.avatar {
   width: 50%;
 }
 ```
-Contoh ini source code CSS buat ngatur ukuran gambar pakai persentase dari wadahnya, sesuai latihan Set the height and width of an image using percent di catatan tadi.
+Contoh ini source code CSS buat ngatur ukuran gambar pakai persentase dari wadahnya.
 
 ### CONTOH 4
 ```
@@ -139,7 +139,7 @@ div {
   height: 100px;
 }
 ```
-Contoh ini source code CSS buat nyelesaiin exercise di halaman W3Schools, yaitu ngasih batas lebar maksimum 500px dengan tinggi 100px.
+Contoh ini source code CSS buat ngasih batas lebar maksimum 500px dengan tinggi 100px.
 
 ### CONTOH 3
 ```
@@ -149,7 +149,7 @@ Contoh ini source code CSS buat nyelesaiin exercise di halaman W3Schools, yaitu 
   background-color: powderblue;
 }
 ```
-Contoh ini source code CSS buat niru skenario Try it Yourself min-width dan max-width pakai satuan piksel biar elemen nggak terlalu sempit atau terlalu lebar.
+Contoh ini source code CSS buat pakai satuan piksel biar elemen nggak terlalu sempit atau terlalu lebar.
 
 ### CONTOH 4
 ```
@@ -159,7 +159,7 @@ Contoh ini source code CSS buat niru skenario Try it Yourself min-width dan max-
   background-color: powderblue;
 }
 ```
-Contoh ini source code CSS buat niru skenario Try it Yourself min-height dan max-height pakai piksel supaya tinggi area konten tetap terkendali.
+Contoh ini source code CSS buat min-height dan max-height pakai piksel supaya tinggi area konten tetap terkendali.
 
 ### CONTOH 5
 ```
@@ -169,4 +169,4 @@ Contoh ini source code CSS buat niru skenario Try it Yourself min-height dan max
   min-height: 120px;
 }
 ```
-Contoh ini source code CSS buat ngingetin aturan prioritas di catatan tadi: meski width ditulis 800px, karena lebih besar dari max-width: 500px, browser tetap pakai batas 500px.
+Contoh ini source code CSS buat meski width ditulis 800px, karena lebih besar dari max-width: 500px, browser tetap pakai batas 500px.
