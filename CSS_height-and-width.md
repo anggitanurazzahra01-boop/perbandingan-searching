@@ -8,7 +8,7 @@ Kelas			: 3-C
 
 Nim			: 1251170027
 
-## MATERI CSS = CSS HEIGHT/WIDTH dan CSS MIN/MAX
+## MATERI CSS = CSS HEIGHT/WIDTH dan CSS MIN/MAX HEIGHT dan WIDTH
 - ## CSS HEIGHT/WIDTH
 ### pengertian
 Jadi menurut catatan dari W3Schools, properti height dan width di CSS itu dipakai buat ngatur tinggi sama lebar sebuah elemen. Yang paling penting dan sering bikin keliru pas awal belajar yaitu height dan width nggak ikut ngitung padding, border, atau margin. Properti ini cuma ngatur ukuran area konten di bagian dalam elemen itu aja. Di materi yang aku ambil juga ada contoh gambaran seperti elemen dengan tinggi 70px dan lebar 100%, terus ada catatan kalau ukuran akhirnya tetap harus dipahami bareng box model saat elemen dikasih ruang luar atau garis tepi.
@@ -83,7 +83,7 @@ Contoh ini source code CSS buat nunjukin cara pakai nilai auto (biar browser ngi
 ```
 Contoh ini source code CSS buat ngewarisin nilai height dan width dari elemen induk ke elemen anak, jadi ukurannya tetap sinkron tanpa nulis ulang angka.
 
-- ## CSS MIN/MAX
+- ## CSS MIN/MAX HEIGHT dan WIDTH
 ### pengertian
 Jadi properti min-width dan max-width dipakai buat ngatur batas bawah sama batas atas lebar elemen, sementara min-height dan max-height ngatur batas bawah sama batas atas tingginya. Ini ngebantu banget untuk bikin layout karena salah satu masalah klasik width biasa adalah kalau jendela browser lebih kecil dari lebar elemen, browser bakal nambahin scrollbar horizontal ke halaman.
 
