@@ -11,7 +11,7 @@ Nim			: 1251170027
 ## MATERI SQL = SQL Min() 
 ### pengertian
 
-Jadi dari yang aku pelajari, MIN() itu adalah salah satu fungsi bawaan di SQL yang masuk kategori fungsi agregat (fungsi yang ngerangkum banyak baris data jadi satu nilai aja). Fungsinya simpel banget: buat nyari satu nilai paling kecil, paling rendah, atau paling awal dari sebuah kolom di dalam tabel.
+Jadi, MIN() itu adalah salah satu fungsi bawaan di SQL yang masuk kategori fungsi agregat (fungsi yang ngerangkum banyak baris data jadi satu nilai aja). Fungsinya simpel banget yaitu buat nyari satu nilai paling kecil, paling rendah, atau paling awal dari sebuah kolom di dalam tabel.
 
 Menurutku fungsi ini ngebantu banget. Bayangin kalau aku punya tabel berisi ribuan data produk atau transaksi, terus harus ngecek satu-satu buat nyari harga paling murah atau tanggal daftar paling lama—pasti capek banget. Nah, pakai MIN(), SQL langsung nemuin hasilnya dalam sekejap.
 
@@ -25,14 +25,17 @@ Example ini nunjukin cara ngambil nilai paling kecil dari kolom Price di tabel P
 ### Konsep & Poin Penting 
 
 - Struktur Dasar:
+
 Cara pakainya tinggal tulis:
 SELECT MIN(nama_kolom) FROM nama_tabel;
 
 - Kasih Nama Kolom Sendiri (AS):
+
 Kalau nggak dikasih alias, judul kolom hasil query-nya bakal tertulis kaku kayak MIN(harga). Biar lebih rapi dan enak dibaca, aku bisa tambahin AS NamaAlias.
 
 - Pakai Filter (WHERE):
-Kalau aku nggak mau ngecek seluruh isi tabel, tinggal tambahin WHERE kondisi supaya SQL cuma nyari nilai terkecil dari baris data yang memenuhi syarat aja.
+
+Kalau nggak mau ngecek seluruh isi tabel, tinggal tambahin WHERE kondisi supaya SQL cuma nyari nilai terkecil dari baris data yang memenuhi syarat aja.
 
 - Nggak Cuma Buat Angka:
 
@@ -43,10 +46,12 @@ Kalau aku nggak mau ngecek seluruh isi tabel, tinggal tambahin WHERE kondisi sup
 > Tanggal (DATE / DATETIME): buat ngambil tanggal paling lama atau paling awal.
 
 - Nilai Kosong (NULL):
-Enaknya lagi, baris yang isinya NULL bakal otomatis diabaikan sama MIN(), jadi aman dan nggak bikin query-ku error.
+
+Enaknya lagi, baris yang isinya NULL bakal otomatis diabaikan sama MIN(), jadi aman dan nggak bikin query error.
 
 - Gabung GROUP BY:
-Kalau aku mau nyari nilai terkecil untuk masing-masing kategori atau kelompok secara terpisah (bukan cuma satu hasil buat seluruh tabel), aku tinggal tambahin GROUP BY nama_kolom_kategori.
+
+Kalau mau nyari nilai terkecil untuk masing-masing kategori atau kelompok secara terpisah (bukan cuma satu hasil buat seluruh tabel), tinggal tambahin GROUP BY nama_kolom_kategori.
 
 ## 5 CONTOH PENERAPAN SOURCECODE SQL MIN()
 
