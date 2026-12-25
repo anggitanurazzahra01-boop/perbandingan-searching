@@ -11,7 +11,7 @@ Nim			: 1251170027
 ## MATERI DART = DART COMPARISON
 ### pengertian
 
-jadi operator ini tuh kayak "juri" yang tugasnya ngebandingin dua nilai dan ngasih jawaban pasti berupa bool (true atau false). Ini kepake banget pas aku butuh bikin kondisi di if atau perulangan. Operatornya ada 6: == (sama dengan), != (nggak sama dengan), > (lebih besar), < (lebih kecil), >= (lebih besar atau sama dengan), dan <= (lebih kecil atau sama dengan). Khusus buat ngebandingin urutan huruf atau teks (string), aku biasa pakai .compareTo().
+jadi operator ini tuh kayak "juri" yang tugasnya ngebandingin dua nilai dan ngasih jawaban pasti berupa bool (true atau false). Ini kepake banget pas butuh bikin kondisi di if atau perulangan. Operatornya ada 6: == (sama dengan), != (nggak sama dengan), > (lebih besar), < (lebih kecil), >= (lebih besar atau sama dengan), dan <= (lebih kecil atau sama dengan). Khusus buat ngebandingin urutan huruf atau teks (string), biasa pakai .compareTo().
 
 ### 6 Simbol Utama yang Wajib Hafal:
 
@@ -61,21 +61,21 @@ Example ini ngebandingin x (5) dan y (3) pakai enam operator perbandingan (==, !
 
 ### CONTOH 1
 ```
-// 1. Cek apakah nilai ujianku sudah memenuhi KKM (>=)
+// 1. Cek apakah nilai ujian anggi sudah memenuhi KKM (>=)
 void main() {
-  int nilaiku = 82;
+  int nilaianggi = 82;
   int kkm = 75;
-  print(nilaiku >= kkm); // true
+  print(nilaianggi >= kkm); // true
 }
 ```
-Contoh ini source code Dart buat ngebandingin nilaiku sama kkm pakai >= buat mastiin nilai ujian sudah memenuhi syarat lulus.
+Contoh ini source code Dart buat ngebandingin nilaianggi sama kkm pakai >= buat mastiin nilai ujian sudah memenuhi syarat lulus.
 
 ### CONTOH 2
 ```
 // 2. Cek apakah password yang diketik cocok (==)
 void main() {
-  String inputPass = "kopi123";
-  String passAsli = "kopi123";
+  String inputPass = "anggi123";
+  String passAsli = "anggi123";
   print(inputPass == passAsli); // true
 }
 ```
@@ -95,8 +95,8 @@ Contoh ini source code Dart buat mastiin jumlah stok tidak sama dengan 0 pakai o
 ```
 // 4. Cek apakah umurku lebih muda dari batas maksimal (<)
 void main() {
-  int umurku = 20;
-  print(umurku < 25); // true
+  int umuranggi = 19;
+  print(umuranggi < 25); // true
 }
 ```
 Contoh ini source code Dart buat ngebandingin umurku dengan batas 25 pakai operator <.
@@ -105,9 +105,9 @@ Contoh ini source code Dart buat ngebandingin umurku dengan batas 25 pakai opera
 ```
 // 5. Bandingin urutan abjad dua nama pakai compareTo()
 void main() {
-  String nama1 = "Budi";
-  String nama2 = "Andi";
-  print(nama1.compareTo(nama2) > 0); // true (B setelah A)
+  String nama1 = "Nur";
+  String nama2 = "Anggi";
+  print(nama1.compareTo(nama2) > 0); // true (N setelah A)
 }
 ```
 Contoh ini source code Dart buat ngebandingin urutan abjad antara nama1 dan nama2 lewat compareTo() lalu mengecek hasilnya lebih besar dari 0.
