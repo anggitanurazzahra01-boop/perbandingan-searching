@@ -17,9 +17,9 @@ Hal yang paling sering bikin bingung di awal itu tanda baca di ujung if. Kalau k
 
 - Tanpa tanda kondisi: else tidak pernah memakai ( ... ) karena ia otomatis menangkap semua kondisi yang gagal di if.
 
-- Larangan titik koma di if: menaruh ; tepat setelah if (kondisi) memutus blok if dan memicu compile error pada else.
+- Larangan titik koma di if: jadi menaruh ; tepat setelah if (kondisi) memutus blok if dan memicu compile error pada else.
 
-- Posisi terikat: else harus langsung mengikuti penutup blok if atau else if tanpa disisipi kode bebas di antaranya.
+- Posisi terikat: jadi else harus langsung mengikuti penutup blok if atau else if tanpa disisipi kode bebas di antaranya.
 
 ### Example JAVA else
 ```
