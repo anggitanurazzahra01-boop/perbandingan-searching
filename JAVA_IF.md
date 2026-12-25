@@ -24,7 +24,7 @@ Di halaman W3Schools juga dijelasin lewat aturan penulisan dan jebakan kecil yan
   > - (!=) (tidak sama dengan) buat nyusun syarat di dalam if.
 
 - 4 jenis pernyataan kondisi: if buat cabang utama, else buat cadangan, else if buat cek kondisi tambahan, dan switch buat memilih satu dari banyak blok alternatif.
-- Aturan case-sensitive: kata kunci if wajib ditulis huruf kecil semua; menulis If atau IF bakal langsung bikin kompilator Java gagal memproses.
+- Aturan case-sensitive: kata kunci if wajib ditulis huruf kecil semua kalo menulis If atau IF bakal langsung bikin kompilator Java gagal memproses.
 - Boolean langsung: variabel bertipe boolean bisa langsung masuk ke if (aktif) tanpa perlu ditulis == true, dan kalau nilainya false blok di dalamnya dilewati.
 - Risiko tanpa { }: kalau kurung kurawal dihilangkan, cuma baris pertama tepat setelah if yang terikat kondisi, sedangkan baris kedua dan seterusnya tetap jalan terus.
 
