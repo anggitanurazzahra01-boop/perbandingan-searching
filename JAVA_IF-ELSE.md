@@ -12,11 +12,11 @@ Nim			: 1251170027
 ### pengertian
 Jadi else if itu dipakai buat nambahin kondisi baru yang baru dicek kalau kondisi if di atasnya ternyata false. Ini cocok banget waktu pilihannya lebih dari dua tapi masih berurutan.
 
-Java menilai kondisinya dari atas ke bawah. Begitu ada satu cabang yang cocok, blok itu langsung dijalankan dan cabang lain di bawahnya dilewati, kalau nggak ada yang cocok, baru else paling bawah yang jalan.
+Java menilai kondisinya dari atas ke bawah. jadi Begitu ada satu cabang yang cocok, blok itu langsung dijalankan dan cabang lain di bawahnya dilewati, kalau nggak ada yang cocok, baru else paling bawah yang jalan.
 
-- Evaluasi berurutan dari atas: Java berhenti memeriksa cabang berikutnya begitu satu kondisi else if bernilai true.
+- Evaluasi berurutan dari atas: Jadi java berhenti memeriksa cabang berikutnya begitu satu kondisi else if bernilai true.
 
-- Jumlah cabang fleksibel: kita bisa menyusun beberapa else if berturut-turut sesuai rentang nilai atau kategori yang dibutuhkan.
+- Jumlah cabang fleksibel: kita bisa menyusun beberapa else if berturut turut sesuai rentang nilai atau kategori yang dibutuhkan.
 
 - Blok else sebagai penutup: diletakkan di paling akhir untuk menangani semua nilai yang tidak lolos dari if maupun else if.
 
