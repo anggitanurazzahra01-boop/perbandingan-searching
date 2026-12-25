@@ -10,7 +10,7 @@ Nim			: 1251170027
 
 ## MATERI JAVA = JAVA (short hand if...else)
 ### pengertian
-Jadi ternary operator itu cara ringkas nulis if...else dalam satu baris pakai pola kondisi ? nilaiTrue : nilaiFalse. Tujuannya biar keputusan simpel nggak makan banyak baris.
+Jadi ternary operator itu cara ringkas nulis if...else dalam satu baris pakai pola kondisi ? nilaiTrue : nilaiFalse. jadi nanti tujuannya biar keputusan simpel nggak makan banyak baris.
 
 Hasilnya bisa langsung disimpan ke variabel atau dikirim ke println(), dan di W3Schools juga ada contoh menumpuknya buat beberapa cabang. Tetap pakai seperlunya aja karena kalau terlalu panjang malah bikin pusing dibaca.
 
